@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1051-height-checker](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1051-height-checker) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## String
 |  |
 | ------- |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [1051-height-checker](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1051-height-checker) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -140,8 +142,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1051-height-checker) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Bubble Sort
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1051-height-checker) |
+## Greedy
+|  |
+| ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 <!---LeetCode Topics End-->
