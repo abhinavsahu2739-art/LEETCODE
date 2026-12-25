@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1051-height-checker](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1051-height-checker) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2418-sort-the-people](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2418-sort-the-people) |
 ## String
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0067-add-binary) |
+| [2418-sort-the-people](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2418-sort-the-people) |
 ## Trie
 |  |
 | ------- |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [1051-height-checker](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1051-height-checker) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2418-sort-the-people](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2418-sort-the-people) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -106,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0013-roman-to-integer) |
+| [2418-sort-the-people](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2418-sort-the-people) |
 ## Stack
 |  |
 | ------- |
