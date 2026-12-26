@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1051-height-checker](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1051-height-checker) |
+| [1480-running-sum-of-1d-array](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2418-sort-the-people](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2418-sort-the-people) |
 ## String
@@ -163,4 +164,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0075-sort-colors) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
