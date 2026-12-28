@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0560-subarray-sum-equals-k](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [1051-height-checker](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1051-height-checker) |
 | [1480-running-sum-of-1d-array](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1732-find-the-highest-altitude) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0013-roman-to-integer) |
+| [0560-subarray-sum-equals-k](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [2418-sort-the-people](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/2418-sort-the-people) |
 ## Stack
 |  |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
