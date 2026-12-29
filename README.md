@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0560-subarray-sum-equals-k](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [1051-height-checker](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1051-height-checker) |
 | [1480-running-sum-of-1d-array](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/1732-find-the-highest-altitude) |
