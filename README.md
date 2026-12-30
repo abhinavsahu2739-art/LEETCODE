@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0283-move-zeroes](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0674-longest-continuous-increasing-subsequence) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0088-merge-sorted-array) |
+| [0283-move-zeroes](https://github.com/abhinavsahu2739-art/LEETCODE/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
 | ------- |
